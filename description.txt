@@ -1,0 +1,30 @@
+We had to create a webpage that shows a list of products and allows the user to filter them based on their category (like Clothing, Electronics, Books). 
+The filtering must happen dynamically using JavaScript without reloading the page.
+
+I Created HTML Structure:
+Added a heading “Product List.”
+Created a dropdown <select> with options like All, Clothing, Electronics, and Books.
+Listed products inside <ul> where each product has a data-category attribute (example: data-category="clothing").
+
+Then applied CSS Styling:
+Designed the product list inside a card-like box.
+Styled each product item with padding, border, and spacing.
+Added a .hidden class to hide products that don’t match the selected category.
+
+Wrote JavaScript Code:
+Used document.querySelectorAll() to select all products.
+Added an event listener on the dropdown (change event)
+When the user selects a category, JavaScript checks each product’s data-category.
+Products that match are displayed; others get the .hidden class.
+
+WORKING:
+
+When the user changes the dropdown value:
+
+If All is selected → all products are visible.
+
+If Clothing is selected → only T-Shirt and Jeans are shown.
+
+If Books is selected → only Novel and Cookbook are shown.
+
+If Electronics is selected → only Headphones and Smartphone are shown.

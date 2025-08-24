@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.card {
+  background: white;
+  border: 2px solid #333;
+  padding: 20px;
+  border-radius: 6px;
+  width: 400px;
+}
+
+.title {
+  margin-top: 0;
+}
+
+.controls {
+  margin-bottom: 16px;
+}
+
+.product-list {
+  list-style: none;
+  padding: 0;
+}
+
+.product-item {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.hidden {
+  display: none;
+}
